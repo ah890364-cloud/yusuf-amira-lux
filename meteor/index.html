@@ -207,13 +207,14 @@
     }
     if(!started)return;
     // meteor streak
-    var mt=1.15;
+    var md=0.55, mt=2.05;
     if(t<mt){
-      var f=t/mt, e=Math.pow(f,.86);
+      var f=Math.max(0,(t-md)/(mt-md)), e=Math.pow(f,.86);
       var x=P0.x+(P1.x-P0.x)*e, y=P0.y+(P1.y-P0.y)*e;
       var e2=Math.max(0,e-0.62);
       var fx=P0.x+(P1.x-P0.x)*e2, fy=P0.y+(P1.y-P0.y)*e2;
       ctx.globalCompositeOperation='lighter';
+      ctx.globalAlpha=1;
       var g=ctx.createLinearGradient(fx,fy,x,y);
       g.addColorStop(0,'rgba(255,206,130,0)');
       g.addColorStop(.5,'rgba(255,226,160,.75)');
