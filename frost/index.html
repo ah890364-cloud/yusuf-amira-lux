@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>يوسف وأميرة — دعوة زفاف</title>
+<meta name="theme-color" content="#f2f1ee">
+<meta name="description" content="يتشرف يوسف وأميرة بدعوتكم لحضور حفل زفافهما.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="يوسف وأميرة — دعوة زفاف">
+<meta property="og:description" content="يتشرفان بدعوتكم لحضور حفل زفافهما.">
+<meta property="og:image" content="https://ah890364-cloud.github.io/yusuf-amira-lux/frost/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="دعوة زفاف يوسف وأميرة">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ah890364-cloud.github.io/yusuf-amira-lux/frost/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pearl:#f4f2ee; --pearl-2:#e9e7e2; --silver:#c7ccd3; --gold:#b3924e;
+    --ink:#2b2b30; --ink-2:#55565c;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{height:100%;margin:0;background:#eeece8;overflow:hidden}
+  body{font-family:"Reem Kufi",system-ui,sans-serif;color:var(--ink)}
+  .stage{position:fixed;inset:0;overflow:hidden}
+
+  /* ---------- the room behind the glass ---------- */
+  .room{position:absolute;inset:0;background:
+      radial-gradient(90% 60% at 22% 12%, #ffffff 0%, #f4f3ef 34%, #e6e5e0 66%, #d7d6d1 100%)}
+  .room::before{content:"";position:absolute;inset:0;background:
+      radial-gradient(45% 38% at 78% 24%, rgba(255,244,214,.85), rgba(255,244,214,0) 70%),
+      radial-gradient(40% 34% at 16% 76%, rgba(214,224,236,.6), rgba(214,224,236,0) 72%)}
+  .bokeh{position:absolute;inset:0;filter:blur(22px);opacity:.85}
+  .bokeh i{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,248,228,.95),rgba(255,248,228,0) 70%)}
+  .bokeh i:nth-child(1){width:34vw;height:34vw;left:-6vw;top:-4vw}
+  .bokeh i:nth-child(2){width:26vw;height:26vw;right:2vw;top:12vh;background:radial-gradient(circle,rgba(238,244,255,.9),rgba(238,244,255,0) 70%)}
+  .bokeh i:nth-child(3){width:30vw;height:30vw;left:12vw;bottom:-8vh;background:radial-gradient(circle,rgba(255,235,205,.8),rgba(255,235,205,0) 70%)}
+  .sheen{position:absolute;inset:-20%;pointer-events:none;opacity:.5;
+    background:linear-gradient(104deg, rgba(255,255,255,0) 38%, rgba(255,255,255,.75) 48%, rgba(255,255,255,0) 58%);
+    transform:translateX(-30%)}
+
+  /* ---------- invitation card (behind the glass) ---------- */
+  .card-wrap{position:absolute;inset:0;display:grid;place-items:center;z-index:2;
+    padding:max(20px,env(safe-area-inset-top)) 16px max(20px,env(safe-area-inset-bottom))}
+  .card{position:relative;width:min(88vw,468px);padding:clamp(34px,8.2vw,52px) clamp(24px,6.4vw,44px);
+    text-align:center;color:var(--ink);border-radius:3px;
+    background:linear-gradient(168deg,#ffffff 0%,#faf9f6 46%,#f1efea 100%);
+    box-shadow:0 50px 90px -40px rgba(60,60,70,.45), 0 0 0 1px rgba(190,193,200,.7),
+      inset 0 1px 0 #fff;
+    transform:scale(.985);transition:transform 1.2s cubic-bezier(.2,.7,.2,1) .35s, box-shadow 1s ease}
+  .card::before{content:"";position:absolute;inset:12px;border:1px solid rgba(179,146,78,.32);pointer-events:none}
+  .card::after{content:"";position:absolute;inset:17px;border:1px solid rgba(199,204,211,.55);pointer-events:none}
+  .silver-line{position:absolute;left:24px;right:24px;top:0;height:2px;
+    background:linear-gradient(90deg,transparent,rgba(199,204,211,.9),transparent)}
+  .inner{position:relative;z-index:1}
+  .kicker{font-size:clamp(10.5px,2.9vw,12px);color:var(--gold);word-spacing:.18em}
+  .kicker::after{content:"";display:block;width:22px;height:1px;background:var(--silver);margin:9px auto 0}
+  .names{margin-top:14px;line-height:1.24}
+  .names .n{display:block;font-family:"Reem Kufi",sans-serif;font-weight:600;
+    font-size:clamp(40px,12vw,66px);letter-spacing:-.01em;
+    background:linear-gradient(174deg,#3a3a41 0%,#22222a 46%,#6b5a35 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    -webkit-text-fill-color:transparent}
+  .amp{display:flex;align-items:center;justify-content:center;gap:12px;margin:6px 0}
+  .amp i{display:block;height:1px;width:clamp(30px,10vw,52px);background:linear-gradient(90deg,transparent,var(--silver))}
+  .amp i:last-child{background:linear-gradient(270deg,transparent,var(--silver))}
+  .amp span{font-family:"Amiri",serif;font-size:clamp(20px,5.4vw,25px);color:var(--gold);line-height:1}
+  .invite{font-family:"Amiri",serif;font-size:clamp(18px,5vw,22px);line-height:1.9;color:var(--ink-2);
+    margin:22px auto 0;max-width:24ch;text-wrap:balance}
+  .mono{margin-top:26px;display:grid;justify-items:center;gap:8px}
+  .mono svg{width:34px;height:34px;color:var(--gold)}
+  .mono span{font-family:"Amiri",serif;font-size:11px;color:var(--gold)}
+
+  /* ---------- the frosted pane ---------- */
+  .frost{position:absolute;inset:0;z-index:4;display:grid;place-items:center;
+    background:linear-gradient(150deg, rgba(255,255,255,.44), rgba(236,238,243,.34) 45%, rgba(255,255,255,.42));
+    -webkit-backdrop-filter:blur(30px) saturate(1.1);
+    backdrop-filter:blur(30px) saturate(1.1);
+    transition:backdrop-filter 1.6s ease, -webkit-backdrop-filter 1.6s ease, opacity 1.4s ease .35s,
+      background 1.4s ease}
+  .frost::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
+    mix-blend-mode:overlay}
+  .frost::after{content:"";position:absolute;inset:0;pointer-events:none;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.8), inset 0 0 90px rgba(255,255,255,.55)}
+  .etch{position:absolute;inset:0;pointer-events:none;opacity:.5;
+    background:repeating-linear-gradient(90deg, rgba(255,255,255,.35) 0 1px, rgba(255,255,255,0) 1px 6px);
+    mix-blend-mode:soft-light}
+  .cover{position:relative;display:grid;justify-items:center;gap:0;text-align:center;padding:0 24px;
+    transition:opacity .7s ease, transform .9s cubic-bezier(.3,.8,.2,1)}
+  .cover .mark{width:clamp(58px,15vw,72px);height:clamp(58px,15vw,72px);color:var(--gold);
+    filter:drop-shadow(0 6px 14px rgba(150,140,120,.25))}
+  .cover h1{margin:14px 0 0;font-family:"Amiri",serif;font-weight:400;font-size:clamp(23px,6.2vw,29px);
+    color:#3b3b42}
+  .cover .sub{margin-top:6px;font-family:"Amiri",serif;font-size:clamp(12.5px,3.4vw,14px);color:#7a7b82}
+  .open-btn{appearance:none;cursor:pointer;margin-top:26px;
+    font-family:"Reem Kufi",sans-serif;font-weight:500;font-size:clamp(15px,4vw,16.5px);
+    color:#3b3427;padding:13px 34px;border-radius:2px;border:1px solid rgba(179,146,78,.55);
+    background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(243,239,229,.95));
+    box-shadow:0 1px 0 #fff inset, 0 10px 26px -14px rgba(90,80,60,.6);
+    transition:transform .3s cubic-bezier(.2,.8,.2,1), box-shadow .3s, border-color .3s}
+  .open-btn:hover{transform:translateY(-1px);box-shadow:0 1px 0 #fff inset, 0 16px 30px -16px rgba(90,80,60,.7)}
+  .open-btn:active{transform:translateY(1px)}
+  .open-btn:focus-visible{outline:2px solid var(--gold);outline-offset:5px}
+  .hint{margin-top:14px;font-family:"Amiri",serif;font-size:clamp(11px,3vw,12.5px);color:#8b8c93}
+
+  /* ---------- open ---------- */
+  .stage.open .frost{-webkit-backdrop-filter:blur(0px) saturate(1);backdrop-filter:blur(0px) saturate(1);
+    background:linear-gradient(150deg, rgba(255,255,255,0), rgba(255,255,255,0));
+    opacity:0;pointer-events:none}
+  .stage.open .card{transform:scale(1);box-shadow:0 44px 80px -36px rgba(60,60,70,.4), 0 0 0 1px rgba(190,193,200,.8), inset 0 1px 0 #fff}
+  .stage.open .sheen{transform:translateX(30%);transition:transform 2.2s cubic-bezier(.4,0,.2,1)}
+  .stage.instant .frost,.stage.instant .card,.stage.instant .sheen,.stage.instant .cover{transition:none!important}
+
+  @media (max-height:720px){
+    .names .n{font-size:clamp(34px,10vw,54px)}
+    .invite{font-size:clamp(16px,4.4vw,19px);margin-top:16px}
+    .card{padding-top:clamp(26px,6.4vw,38px);padding-bottom:clamp(26px,6.4vw,38px)}
+    .mono{margin-top:18px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .frost,.card,.sheen,.cover{transition-duration:.001s!important}
+  }
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="room">
+    <div class="bokeh"><i></i><i></i><i></i></div>
+    <div class="sheen"></div>
+  </div>
+
+  <div class="card-wrap">
+    <div class="card" role="article" aria-label="دعوة زفاف يوسف وأميرة">
+      <div class="silver-line"></div>
+      <div class="inner">
+        <div class="kicker">دعوة زفاف</div>
+        <div class="names">
+          <span class="n">يوسف</span>
+          <span class="amp"><i></i><span>و</span><i></i></span>
+          <span class="n">أميرة</span>
+        </div>
+        <p class="invite">يتشرفان بدعوتكم لحضور حفل زفافهما</p>
+        <div class="mono">
+          <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <path d="M20 4.5 31 11v18L20 35.5 9 29V11L20 4.5Z" stroke="currentColor" stroke-width=".9"/>
+            <path d="M20 10.5 26.5 14.5v11L20 29.5 13.5 25.5v-11L20 10.5Z" stroke="currentColor" stroke-width=".6" opacity=".6"/>
+            <path d="M15.5 20h9" stroke="currentColor" stroke-width=".8" opacity=".8"/>
+          </svg>
+          <span>يوسف وأميرة</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="frost">
+    <div class="etch"></div>
+    <div class="cover">
+      <svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M32 4 54 16.5v29L32 58 10 45.5v-29L32 4Z" stroke="currentColor" stroke-width="1"/>
+        <path d="M32 11 48 20v22L32 51 16 42V20L32 11Z" stroke="currentColor" stroke-width=".55" opacity=".65"/>
+        <path d="M32 21.5 39.5 32 32 42.5 24.5 32 32 21.5Z" stroke="currentColor" stroke-width=".8" opacity=".8"/>
+      </svg>
+      <h1>دعوة زفاف</h1>
+      <div class="sub">خلف الزجاج</div>
+      <button class="open-btn" id="openBtn" type="button">افتح الدعوة</button>
+      <div class="hint">اضغط ليصفو الزجاج</div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var stage = document.getElementById('stage'), btn = document.getElementById('openBtn');
+  function open(){
+    if (stage.classList.contains('open')) return;
+    stage.classList.add('open');
+    btn.setAttribute('aria-expanded','true');
+  }
+  btn.addEventListener('click', open);
+  if (location.hash === '#open' || /[?&]s=open/.test(location.search)) {
+    stage.classList.add('instant'); open();
+  }
+})();
+</script>
+</body>
+</html>
