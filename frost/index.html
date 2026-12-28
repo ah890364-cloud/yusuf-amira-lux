@@ -17,7 +17,7 @@
 <meta name="twitter:image" content="https://ah890364-cloud.github.io/yusuf-amira-lux/frost/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --pearl:#f4f2ee; --pearl-2:#e9e7e2; --silver:#c7ccd3; --gold:#b3924e;
@@ -25,27 +25,30 @@
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{height:100%;margin:0;background:#eeece8;overflow:hidden}
-  body{font-family:"Reem Kufi",system-ui,sans-serif;color:var(--ink)}
+  body{font-family:"Amiri",serif;color:var(--ink)}
   .stage{position:fixed;inset:0;overflow:hidden}
 
   /* ---------- the room behind the glass ---------- */
   .room{position:absolute;inset:0;background:
-      radial-gradient(90% 60% at 22% 12%, #ffffff 0%, #f4f3ef 34%, #e6e5e0 66%, #d7d6d1 100%)}
+      radial-gradient(88% 58% at 24% 10%, #ffffff 0%, #efeee9 30%, #dcdbd6 58%, #bfc1c2 82%, #a9adb2 100%)}
   .room::before{content:"";position:absolute;inset:0;background:
-      radial-gradient(45% 38% at 78% 24%, rgba(255,244,214,.85), rgba(255,244,214,0) 70%),
-      radial-gradient(40% 34% at 16% 76%, rgba(214,224,236,.6), rgba(214,224,236,0) 72%)}
-  .bokeh{position:absolute;inset:0;filter:blur(22px);opacity:.85}
+      radial-gradient(48% 40% at 76% 22%, rgba(255,236,186,.9), rgba(255,236,186,0) 70%),
+      radial-gradient(44% 36% at 14% 78%, rgba(186,204,224,.75), rgba(186,204,224,0) 72%),
+      radial-gradient(60% 40% at 50% 100%, rgba(120,130,140,.35), rgba(120,130,140,0) 70%)}
+  .bokeh{position:absolute;inset:0;filter:blur(24px);opacity:1}
   .bokeh i{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,248,228,.95),rgba(255,248,228,0) 70%)}
   .bokeh i:nth-child(1){width:34vw;height:34vw;left:-6vw;top:-4vw}
   .bokeh i:nth-child(2){width:26vw;height:26vw;right:2vw;top:12vh;background:radial-gradient(circle,rgba(238,244,255,.9),rgba(238,244,255,0) 70%)}
   .bokeh i:nth-child(3){width:30vw;height:30vw;left:12vw;bottom:-8vh;background:radial-gradient(circle,rgba(255,235,205,.8),rgba(255,235,205,0) 70%)}
-  .sheen{position:absolute;inset:-20%;pointer-events:none;opacity:.5;
+  .sheen{position:absolute;inset:-20% -20% 40% -20%;pointer-events:none;opacity:.28;
     background:linear-gradient(104deg, rgba(255,255,255,0) 38%, rgba(255,255,255,.75) 48%, rgba(255,255,255,0) 58%);
     transform:translateX(-30%)}
 
   /* ---------- invitation card (behind the glass) ---------- */
   .card-wrap{position:absolute;inset:0;display:grid;place-items:center;z-index:2;
-    padding:max(20px,env(safe-area-inset-top)) 16px max(20px,env(safe-area-inset-bottom))}
+    padding:max(20px,env(safe-area-inset-top)) 16px max(20px,env(safe-area-inset-bottom));
+    filter:blur(17px) saturate(1.05) brightness(1.03);
+    transition:filter 1.7s cubic-bezier(.4,0,.2,1) .15s}
   .card{position:relative;width:min(88vw,468px);padding:clamp(34px,8.2vw,52px) clamp(24px,6.4vw,44px);
     text-align:center;color:var(--ink);border-radius:3px;
     background:linear-gradient(168deg,#ffffff 0%,#faf9f6 46%,#f1efea 100%);
@@ -60,7 +63,7 @@
   .kicker{font-size:clamp(10.5px,2.9vw,12px);color:var(--gold);word-spacing:.18em}
   .kicker::after{content:"";display:block;width:22px;height:1px;background:var(--silver);margin:9px auto 0}
   .names{margin-top:14px;line-height:1.24}
-  .names .n{display:block;font-family:"Reem Kufi",sans-serif;font-weight:600;
+  .names .n{display:block;font-family:"Amiri",serif;font-weight:700;
     font-size:clamp(40px,12vw,66px);letter-spacing:-.01em;
     background:linear-gradient(174deg,#3a3a41 0%,#22222a 46%,#6b5a35 100%);
     -webkit-background-clip:text;background-clip:text;color:transparent;
@@ -77,9 +80,7 @@
 
   /* ---------- the frosted pane ---------- */
   .frost{position:absolute;inset:0;z-index:4;display:grid;place-items:center;
-    background:linear-gradient(150deg, rgba(255,255,255,.44), rgba(236,238,243,.34) 45%, rgba(255,255,255,.42));
-    -webkit-backdrop-filter:blur(30px) saturate(1.1);
-    backdrop-filter:blur(30px) saturate(1.1);
+    background:linear-gradient(150deg, rgba(255,255,255,.5), rgba(230,234,240,.42) 45%, rgba(255,255,255,.48));
     transition:backdrop-filter 1.6s ease, -webkit-backdrop-filter 1.6s ease, opacity 1.4s ease .35s,
       background 1.4s ease}
   .frost::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
@@ -87,18 +88,19 @@
     mix-blend-mode:overlay}
   .frost::after{content:"";position:absolute;inset:0;pointer-events:none;
     box-shadow:inset 0 0 0 1px rgba(255,255,255,.8), inset 0 0 90px rgba(255,255,255,.55)}
-  .etch{position:absolute;inset:0;pointer-events:none;opacity:.5;
+  .etch{position:absolute;inset:0;pointer-events:none;opacity:.32;
     background:repeating-linear-gradient(90deg, rgba(255,255,255,.35) 0 1px, rgba(255,255,255,0) 1px 6px);
     mix-blend-mode:soft-light}
-  .cover{position:relative;display:grid;justify-items:center;gap:0;text-align:center;padding:0 24px;
+  .cover-wrap{position:absolute;inset:0;z-index:6;display:grid;place-items:center;pointer-events:none;
     transition:opacity .7s ease, transform .9s cubic-bezier(.3,.8,.2,1)}
+  .cover{position:relative;display:grid;justify-items:center;gap:0;text-align:center;padding:0 24px;pointer-events:auto}
   .cover .mark{width:clamp(58px,15vw,72px);height:clamp(58px,15vw,72px);color:var(--gold);
     filter:drop-shadow(0 6px 14px rgba(150,140,120,.25))}
   .cover h1{margin:14px 0 0;font-family:"Amiri",serif;font-weight:400;font-size:clamp(23px,6.2vw,29px);
     color:#3b3b42}
   .cover .sub{margin-top:6px;font-family:"Amiri",serif;font-size:clamp(12.5px,3.4vw,14px);color:#7a7b82}
   .open-btn{appearance:none;cursor:pointer;margin-top:26px;
-    font-family:"Reem Kufi",sans-serif;font-weight:500;font-size:clamp(15px,4vw,16.5px);
+    font-family:"Amiri",serif;font-weight:600;letter-spacing:.2px;font-size:clamp(16px,4.4vw,18px);
     color:#3b3427;padding:13px 34px;border-radius:2px;border:1px solid rgba(179,146,78,.55);
     background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(243,239,229,.95));
     box-shadow:0 1px 0 #fff inset, 0 10px 26px -14px rgba(90,80,60,.6);
@@ -109,12 +111,13 @@
   .hint{margin-top:14px;font-family:"Amiri",serif;font-size:clamp(11px,3vw,12.5px);color:#8b8c93}
 
   /* ---------- open ---------- */
-  .stage.open .frost{-webkit-backdrop-filter:blur(0px) saturate(1);backdrop-filter:blur(0px) saturate(1);
-    background:linear-gradient(150deg, rgba(255,255,255,0), rgba(255,255,255,0));
+  .stage.open .cover-wrap{opacity:0;transform:scale(.97);pointer-events:none}
+  .stage.open .frost{background:linear-gradient(150deg, rgba(255,255,255,0), rgba(255,255,255,0));
     opacity:0;pointer-events:none}
+  .stage.open .card-wrap{filter:blur(0) saturate(1) brightness(1)}
   .stage.open .card{transform:scale(1);box-shadow:0 44px 80px -36px rgba(60,60,70,.4), 0 0 0 1px rgba(190,193,200,.8), inset 0 1px 0 #fff}
   .stage.open .sheen{transform:translateX(30%);transition:transform 2.2s cubic-bezier(.4,0,.2,1)}
-  .stage.instant .frost,.stage.instant .card,.stage.instant .sheen,.stage.instant .cover{transition:none!important}
+  .stage.instant .frost,.stage.instant .card,.stage.instant .sheen,.stage.instant .cover-wrap,.stage.instant .card-wrap{transition:none!important}
 
   @media (max-height:720px){
     .names .n{font-size:clamp(34px,10vw,54px)}
@@ -123,7 +126,7 @@
     .mono{margin-top:18px}
   }
   @media (prefers-reduced-motion:reduce){
-    .frost,.card,.sheen,.cover{transition-duration:.001s!important}
+    .frost,.card,.sheen,.cover-wrap,.card-wrap{transition-duration:.001s!important}
   }
 </style>
 </head>
@@ -159,6 +162,9 @@
 
   <div class="frost">
     <div class="etch"></div>
+  </div>
+
+  <div class="cover-wrap">
     <div class="cover">
       <svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
         <path d="M32 4 54 16.5v29L32 58 10 45.5v-29L32 4Z" stroke="currentColor" stroke-width="1"/>
